@@ -33,7 +33,7 @@ class Arbiter3Direct extends Module {
   val request = io.request
 
   //- start arbiter3-direct
-  val grant = WireDefault("b0000".U(3.W))
+  val grant = WireDefault("b000".U(3.W))
   switch (request) {
     is ("b000".U) { grant := "b000".U}
     is ("b001".U) { grant := "b001".U}
